@@ -291,3 +291,16 @@ h3 {
     gap: 2px;
   }
 }
+
+/* ---------- 外部リンク ---------- */
+
+main a[href^="https://"]::after,
+main a[href^="http://"]::after {
+  content: "↗" / "";
+  display: inline-block;
+  margin-left: 0.22em;
+  font-size: 0.85em;
+  font-weight: 500;
+  line-height: 1;
+  text-decoration: none;
+}

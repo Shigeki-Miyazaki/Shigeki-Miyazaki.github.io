@@ -7,7 +7,6 @@
     ["index", "Home", "ホーム"],
     ["publications", "Publications", "論文"],
     ["talks", "Talks", "発表"],
-    ["notes", "Notes", "ノート"],
     ["cv", "CV", "経歴"]
   ];
 
