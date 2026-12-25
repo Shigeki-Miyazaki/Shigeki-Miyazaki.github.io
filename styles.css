@@ -304,3 +304,16 @@ main a[href^="http://"]::after {
   line-height: 1;
   text-decoration: none;
 }
+
+/* ---------- 発表ページのリンク ---------- */
+
+.talk-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+}
+
+.talk-links a {
+  margin-right: 0;
+  white-space: nowrap;
+}
