@@ -127,6 +127,12 @@ h3 {
   font-size: 1.05rem;
 }
 
+/* 論文・発表の年別見出し */
+body[data-page="publications"] main h3,
+body[data-page="talks"] main h3 {
+  font-size: 1.3rem;
+}
+
 .affiliation {
   color: #7d8790;
 }
