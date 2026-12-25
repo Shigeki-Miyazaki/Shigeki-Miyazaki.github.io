@@ -314,6 +314,8 @@ main a[href^="http://"]::after {
 }
 
 .talk-links a {
+  font-size: 0.85rem;
+  font-weight: 500;
   margin-right: 0;
   white-space: nowrap;
 }
